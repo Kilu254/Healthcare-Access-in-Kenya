@@ -44,7 +44,19 @@ The project uses three main data sources:
 
 The original datasets are stored in the `data/` directory.
 
-*Note: Add the original healthcare facility dataset source URL and its reference date here once verified.*
+**Healthcare Facilities Dataset**
+- **Dataset:** Health Facilities in Kenya
+- **Publisher:** Code for Africa
+- **Platform:** openAFRICA
+- **Original source:** Kenya eHealth Facility Registry
+- **Created:** 21 October 2015
+- **Platform last updated:** 30 November 2023
+- **License:** Creative Commons Attribution
+- **Download format used:** Excel (.xls)
+
+Source: https://open.africa/en/dataset/health-facilities-in-kenya
+
+*Note: The platform's last-updated date does not establish the exact reference date of the downloaded spreadsheet. The analysis therefore treats the facility data's precise reference date as unconfirmed.*
 
 ## Methodology
 
